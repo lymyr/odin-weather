@@ -1,11 +1,30 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <h1>test</h1>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Odin Weather</title>
+  </head>
+  <body>
+    <div class="master-container">
+      <div class="display"></div>
+
+      <div class="input-container">
+        <div>
+          <button id="cel">Metric</button>
+          <button id="fah">Imperial</button>
+        </div>
+        <div>
+          <div>
+            <div>
+              <label for="location">Location</label>
+              <input id="location" placeholder="Enter location/address" />
+            </div>
+            <button class="search">Search</button>
+          </div>
+          <p class="error"></p>
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
