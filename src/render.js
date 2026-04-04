@@ -127,6 +127,7 @@ class Render {
   }
 
   static displayWeather(json) {
+    this.clearDisplay();
     this.#setupDisplay();
 
     document
