@@ -30,7 +30,3 @@ Render.celBtn.click();
 
 const img = new Image();
 Render.display.appendChild(img);
-
-console.log(await import(`./assets/fog.svg`).default);
-
-// check bookmark icons weather

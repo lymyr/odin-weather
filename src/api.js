@@ -5,6 +5,7 @@ class Weather {
   static async search(loc) {
     const cleanedLoc = loc.replace(/(\s|,)+/g, "+");
     try {
+      Render.isLoading = true;
       Render.clearDisplay();
       Render.load();
       // key is public. assignment does not involve backend
@@ -16,7 +17,8 @@ class Weather {
       Render.displayWeather(response);
     } catch (e) {
       Render.error.textContent = e;
-      console.log(e);
+    } finally {
+      Render.isLoading = false;
     }
   }
 }

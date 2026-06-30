@@ -40,6 +40,8 @@ class Render {
 
   static #days = []; // have icon, conditions, description
 
+  static isLoading = false;
+
   static clearInput() {
     this.input.value = "";
   }
@@ -180,16 +182,15 @@ class Render {
     load.textContent = "";
     load.setAttribute("class", "load");
     this.display.appendChild(load);
+    
     let i = 1;
-    while (true) {
+    while (this.isLoading) {
       await this.#addDot(load);
       if (i % 4 == 0) load.textContent = "";
       i += 1;
-      if (this.error.textContent != "") {
-        load.textContent = ":(";
-        break;
-      }
     }
+
+    if (this.error.textContent != "") load.textContent = ":(";
   }
 
   static async #addDot(elem) {
